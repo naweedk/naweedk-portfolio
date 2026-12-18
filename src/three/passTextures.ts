@@ -134,11 +134,11 @@ export function createPassFrontTexture(
     ctx.drawImage(
       portraitImage,
       frameX + (frameW - dw) / 2,
-      frameY + (frameH - dh) / 2,
+      frameY + (frameH - dh) * 0.22,
       dw,
       dh,
     );
-    ctx.fillStyle = "rgba(180, 255, 45, 0.12)";
+    ctx.fillStyle = "rgba(180, 255, 45, 0.1)";
     ctx.fillRect(frameX, frameY, frameW, frameH);
   } else {
     // Crisp editorial 3D wireframe / aperture emblem + stylized silhouette

@@ -1,3 +1,5 @@
+import profilePhoto from "../assets/profile.jpg";
+
 export interface ProjectItem {
   id: string;
   number: string;
@@ -76,7 +78,7 @@ export const PROFILE: PortfolioProfile = {
   edition: "FOLIO 26",
   passId: "001 / ALL-ACCESS",
   backPassId: "001 / DEVELOPER ACCESS",
-  backHeadingTop: "FRONTEND",
+  backHeadingTop: "SOFTWARE",
   backHeadingBottom: "DEVELOPER",
   backFooterTag: "DEVELOPER · ALL ACCESS",
   strapText: "FOLIO 26 · SOFTWARE DEVELOPER · ",
@@ -89,7 +91,7 @@ export const PROFILE: PortfolioProfile = {
   githubUrl: "https://github.com/naweedk",
   linkedinUrl: "https://www.linkedin.com/in/mohdnaweedkhan29/",
   instagramUrl: "https://www.instagram.com/__thenaweedkhan__/",
-  portraitUrl: null,
+  portraitUrl: profilePhoto,
   accessZones: [
     "FRONTEND DEVELOPMENT",
     "FULL STACK DEVELOPMENT",

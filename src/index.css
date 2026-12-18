@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", Impact, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-ink: #070807;
+  --color-ink-2: #0e100d;
+  --color-bone: #f3f3ef;
+  --color-lime: #d8ff3f;
+  --color-lime-dim: #9ec224;
+  --color-mist: #a6aba0;
+  --color-dim: #666b61;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #070807;
+    color: #f3f3ef;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.film-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}

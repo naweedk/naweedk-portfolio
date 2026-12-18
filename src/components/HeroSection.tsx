@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Globe, RotateCw } from "lucide-react";
+import { ArrowDown, Globe, RotateCw } from "lucide-react";
 import type { PortfolioProfile } from "../config/profile";
 import { LanyardPassScene } from "../three/LanyardPassScene";
 
@@ -108,7 +108,7 @@ export function HeroSection({
         </p>
       </div>
 
-      {/* Bottom Interactive Controls */}
+      {/* Bottom Interactive Controls & Scroll Cue */}
       <div className="pointer-events-none relative z-30 mx-auto flex w-full max-w-[1440px] items-center justify-between gap-4 px-5 pb-4 sm:px-8">
         <div className="pointer-events-auto flex items-center gap-2">
           <span className="rounded-full border border-white/15 bg-[#070807]/80 px-3 py-1 font-mono text-[10px] uppercase tracking-[0.14em] text-[#a6aba0] backdrop-blur">
@@ -123,6 +123,14 @@ export function HeroSection({
             {isBackFace ? "Front" : "Back"}
           </button>
         </div>
+
+        <a
+          href="#experience"
+          className="pointer-events-auto inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#070807]/80 px-3.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-[#f3f3ef] backdrop-blur transition hover:border-[#d8ff3f] hover:text-[#d8ff3f]"
+        >
+          <span>Scroll</span>
+          <ArrowDown className="h-3 w-3 text-[#d8ff3f]" />
+        </a>
       </div>
     </section>
   );
